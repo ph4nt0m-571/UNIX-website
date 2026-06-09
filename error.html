@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>About Us</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <script src="assets/js/script.js"></script>
+
+        <!-- google fonts links -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- poppins font link -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+        <!-- cousine font link -->
+        <link href="https://fonts.googleapis.com/css2?family=Cousine:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        
+    </head>
+
+    <body>
+
+        <!-- desktop nav -->
+        <div class="top-nav">
+            <!-- logomark in top left corner -->
+            <a href="index.html"><img src="assets/img/unixWizard.svg" id="logomark"></a>
+
+            <!-- open button for mobile nav -->
+            <span id="openbtn" onclick="openNav()">&#9776;</span>
+
+            <!-- list of nav links for desktop nav, including dropdown on the about section -->
+            <div class="nav-links"> 
+
+                <!-- dropdown stuff -->
+                <div class="dropdown">
+                    <a class="drop-button">About</a>
+                    <div class="dropdown-content">
+                        <a href="about.html">About Us</a>
+                        <a href="references.html">References</a>
+                        <a href="feedback.html">Feedback</a>
+                        <a href="comments.html">Comments</a>
+                    </div> <!-- end of dropdown-content div -->
+                </div> <!-- end of dropdown div -->
+                
+                <!-- plain horizontal topnav links -->
+                <a href="history.html">History</a>
+                <a href="commands.html">Commands and Shell Scripting</a>
+                <a href="file.html">File System and Permissions</a>
+                <a href="variants.html">Variants and Distributions</a>
+                <a href="security.html">Security and Best Practices</a>
+            </div> <!-- end of nav-links div -->
+        </div> <!-- end of top-nav div -->
+
+        <!-- mobile nav -->
+        <div id="mobile-nav" class="overlay">
+            
+            <!-- close button for mobile curtain nav -->
+            <a href="javascript:void(0)" id="closebtn" onclick="closeNav()">&times;</a>
+
+            <!-- overlay -->
+            <div class="overlay-content">
+                <a href="index.html">Home</a>
+                <a href="security.html">Security and Best Practices</a>
+                <a href="variants.html">Variants and Distributions</a>
+                <a href="file.html">File System and Permissions</a>
+                <a href="commands.html">Commands and Shell Scripting</a>
+                <a href="history.html">History</a>
+                <a href="about.html">About Us</a>
+                <a href="references.html">References</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="comments.html">Comments</a>
+            </div> <!-- end of overlay-content div -->
+        </div> <!-- end of mobile-nav/overlay div -->
+
+        <div class="page-content">
+
+        <!-- Page information -->
+        <h1 class="heading">404 Error</h1>
+
+            <div class="body-copy">
+
+                <h2 id="error">The page that you're looking for has been moved. Return to <a id="error-link" href="index.html">home</a>.</h2>
+
+            </div> <!-- end of body-copy div -->
+
+        </div> <!-- end of page-content div -->
+
+        <footer>
+            <p>All Rights Reserved | Copyright 2023</p>
+        </footer>
+
+    </body>
+
+</html>
